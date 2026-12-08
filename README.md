@@ -1,4 +1,4 @@
-# Monika Agnieszka Tabor
+#  Guarding Tacit Knowledge & Experience in AI Workflows
 
 **Operating Models & Data Architecture | Business Analysis, Data Governance (DAMA-DMBOK) | AI Readiness**
 
