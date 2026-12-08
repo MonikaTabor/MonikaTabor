@@ -20,8 +20,8 @@ A working space for testing how structured knowledge, validation contracts, and 
 - **Explainable AI & Output Validation:** Deterministic JSON schemas, prompt specifications, and validation rules built for reproducibility and error control.
 - **Data Governance & Controlling-as-Code:** Practical DAMA-DMBOK patterns translated into point-of-entry data quality checks, master data rules, and cross-system reconciliation logic.
 - **Process-to-IT Architecture:** Operational decomposition (BPMN / Mermaid), exception-handling flows, and event telemetry taxonomies ready for engineering teams.
-- **Context & Knowledge Engineering – AI Second Brain** and **Digital Twin concepts**
-
+- **Context & Knowledge Engineering:** Structuring domain context and knowledge layers into explicit, verifiable rules and schemas.
+- **Digital Twin concepts**: Exploring operational state models and simulation/mirroring patterns tied to real process constraints.
 
 ### Working toolkit & standards
 
@@ -31,8 +31,7 @@ A working space for testing how structured knowledge, validation contracts, and 
 
 **Technical Foundations:** `Python (foundations)` · `Java (foundations)` · `NVIDIA Machine Learning Fundamentals`
 
-**Exploring (technical):** `Agent-to-Agent (A2A)` · `Second Brain / Knowledge Architecture`
-
+**Exploring (technical):** `Agent-to-Agent (A2A)` · `Second Brain Architecture`
 
 
 ---
