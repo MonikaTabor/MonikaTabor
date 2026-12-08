@@ -2,8 +2,7 @@
 
 **Operating Models & Data Architecture | Business Analysis, Data Governance (DAMA-DMBOK) | AI Readiness**
 
-I work where business strategy has to hold up in operations, data, and P&L accountability. 
-This GitHub is a public notebook of practical artifacts—translating complex operational rules into data structures, validation logic, and audit-ready AI specifications.
+I work where business strategy has to hold up in operations, data, and real execution. This GitHub is a public notebook of practical artifacts—translating complex operational rules into data structures, validation logic, and audit-ready AI specifications.
 
 ### Context & perspective
 Complex systems and AI initiatives rarely fail from lack of ambition—they fail when implicit assumptions, unexamined decisions, and uncodified practices hit real constraints.
@@ -13,15 +12,14 @@ Complex systems and AI initiatives rarely fail from lack of ambition—they fail
 - **Data & governance before automation:** Grounding workflows in data quality, clear definitions, and accountability so automation and AI scale reliability rather than amplifying noise.
 - **Execution in real constraints:** Keeping architecture tied to practical trade-offs, system boundaries, and working reality rather than abstract models or buzzwords.
 
-
-###  Exploring & Focus of public repositories
+### Exploring & Focus of public repositories
 A working space for testing how structured knowledge, validation contracts, and agentic flows hold up outside slide decks—keeping general architecture separate from domain adaptations and synthetic examples.
 
 - **Explainable AI & Output Validation:** Deterministic JSON schemas, prompt specifications, and validation rules built for reproducibility and error control.
 - **Data Governance & Controlling-as-Code:** Practical DAMA-DMBOK patterns translated into point-of-entry data quality checks, master data rules, and cross-system reconciliation logic.
 - **Process-to-IT Architecture:** Operational decomposition (BPMN / Mermaid), exception-handling flows, and event telemetry taxonomies ready for engineering teams.
 - **Context & Knowledge Engineering:** Structuring domain context and knowledge layers into explicit, verifiable rules and schemas.
-- **Digital Twin concepts**: Exploring operational state models and simulation/mirroring patterns tied to real process constraints.
+- **Digital Twin concepts:** Exploring operational state models and simulation/mirroring patterns tied to real process constraints.
 
 ### Working toolkit & standards
 
@@ -33,6 +31,5 @@ A working space for testing how structured knowledge, validation contracts, and 
 
 **Exploring (technical):** `Agent-to-Agent (A2A)` · `Second Brain Architecture`
 
-
 ---
-Connect on [LinkedIn](https://www.linkedin.com/in/monikataboragraconcept/)
+[Connect on LinkedIn](https://www.linkedin.com/in/monikataboragraconcept/)
