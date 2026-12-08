@@ -18,10 +18,12 @@ Leader of the *Data-Driven Transformation* working group at DAMA Poland Chapter.
 ### Working toolkit & standards
 
 **Business & Governance:** `DAMA-DMBOK` · `VSM` · `Prince2 / PMBOK` · `Agile / Scrum` · `ITIL` · `ADKAR`
+
 **Business–IT Bridge & Data:** `BPMN / UML / Mermaid` · `JSON Schema` · `SQL & Database Logic` · `Prompt & Validation Logic` · `Google AI Studio` · `Jira`
+
 **Technical Foundations:** `Python (foundations)` · `Java (foundations)` · `NVIDIA Machine Learning Fundamentals`
 
-**Currently exploring:** `Agent-to-Agent (A2A) protocols` · `Context & Knowledge Engineering - AI Second Brain' · 'Digital Twin concepts'
+**Currently exploring:** `Agent-to-Agent (A2A) protocols` · `Context & Knowledge Engineering – AI Second Brain` · `Digital Twin concepts`
 
 ---
 Connect on [LinkedIn](https://www.linkedin.com/in/monikataboragraconcept/)
