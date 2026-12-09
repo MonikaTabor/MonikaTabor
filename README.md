@@ -23,7 +23,7 @@ A working space for testing how structured knowledge, validation contracts, and 
 
 ### Working toolkit & standards
 
-**Business & Governance:** `DAMA-DMBOK` · `VSM` · `Prince2 / PMBOK` · `Agile / Scrum` · `ITIL` · `ADKAR`
+**Business & Governance:** `DAMA-DMBOK`· `BABOK` · `VSM` · `Prince2 / PMBOK` · `Agile / Scrum` · `ITIL` · `ADKAR`
 
 **Business–IT Bridge & Data:** `BPMN / UML / Mermaid` · `JSON Schema` · `SQL & Database Logic` · `Prompt & Validation Logic` · `Google AI Studio` · `Jira`
 
