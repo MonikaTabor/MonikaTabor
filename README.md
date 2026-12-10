@@ -1,6 +1,6 @@
 #  Guarding Tacit Knowledge & Experience in AI Workflows
 
-**Operating Models & Data Architecture | Business Analysis, Data Governance (DAMA-DMBOK) | AI Readiness**
+**Operating Models & Data Architecture | Business Analysis, Data Governance (DAMA-DMBOK) | Agentic Workflows & Deterministic Guardrails**
 
 I work where business strategy has to hold up in operations, data, and real execution. This GitHub is a public notebook of practical artifacts—translating complex operational rules into data structures, validation logic, and audit-ready AI specifications.
 
